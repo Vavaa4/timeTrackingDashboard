@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+@import url("https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,300..900;1,300..900&display=swap");
 
 :root {
   --puple-600: hsl(246, 80%, 60%);
@@ -61,33 +61,33 @@ body {
   border: 2px solid white;
   border-radius: 50%;
 }
-.header p{
+.header p {
   margin: 2.5rem 0 0 0;
   font-weight: 100;
   font-size: 14px;
 }
-.period{
+.period {
   height: 30%;
   display: flex;
   flex-direction: column;
   justify-content: space-evenly;
 }
-.period p{
+.period p {
   margin: 0;
   color: var(--purple-light);
   font-size: 14px;
   cursor: pointer;
 }
-.period p:hover{
+.period p:hover {
   color: white;
 }
-#firstCardTitle{
+#firstCardTitle {
   margin: 0;
   margin-right: 1rem;
   font-weight: 300;
   font-size: 2rem;
 }
-.firstCardText{
+.firstCardText {
   padding-left: 1rem;
 }
 #div2 {
@@ -115,86 +115,87 @@ body {
   background-color: var(--yellow-self);
 }
 
-.inner div:last-child{
+.inner div:last-child {
   flex-direction: column;
   align-items: flex-start;
 }
-.outer{
+.outer {
   display: flex;
   flex-direction: column;
   justify-content: space-between;
   border-radius: 12px 12px 20px 20px;
   align-items: end;
 }
-.outer img{
+.outer img {
   height: 2.5rem;
   width: 2.5rem;
 }
-.inner{
+.inner {
   height: 80%;
   width: 100%;
   border-radius: 12px;
   color: white;
   background-color: var(--navy-blue);
 }
-.inner div{
+.inner div {
   display: flex;
   justify-content: space-between;
   align-items: center;
 }
-.inner img{
+.inner img {
   margin-right: 1rem;
   height: 0.3rem;
   width: 1.2rem;
 }
-.inner p, h2{
+.inner p,
+h2 {
   margin: 1rem;
 }
-.inner h2{
+.inner h2 {
   font-weight: 100;
   font-size: 2.7rem;
 }
-.innerText{
+.innerText {
   color: var(--navy-light);
   font-size: 14px;
 }
-.attribution p{
+.attribution p {
   color: white;
 }
-.attribution a{
+.attribution a {
   font-size: 0.8rem;
   color: var(--orange-work);
 }
 
-@media(max-width: 768px){
-  #dashboard{
+@media (max-width: 768px) {
+  #dashboard {
     display: flex;
     flex-direction: column;
     width: 90%;
     margin-top: 3rem;
   }
-  .header{
+  .header {
     flex-direction: row;
     align-items: center;
     padding-top: 1.5rem;
     padding-bottom: 3rem;
   }
-  .period{
+  .period {
     flex-direction: row;
     padding-top: 2rem;
     padding-bottom: 2rem;
   }
-  .period p{
+  .period p {
     font-size: 1.4rem;
   }
-  .inner{
+  .inner {
     padding-bottom: 1.5rem;
   }
-  .inner div:last-child{
+  .inner div:last-child {
     flex-direction: row;
     align-items: center;
   }
-  .inner p{
+  .inner p {
     font-size: 1.2rem;
   }
 }
